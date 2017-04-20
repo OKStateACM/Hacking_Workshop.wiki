@@ -1,4 +1,5 @@
 <div id="what"></div>
+
 ### What is Hacking?
 
 The words "hack" and "hacker" have meant many things to many people. For instance, the [Jargon File](http://www.catb.org/~esr/jargon/html/online-preface.html), a self-proclaimed "comprehensive compendium of hacker slang illuminating many aspects of hackish tradition, folklore, and humor," [gives eight definitions](http://www.catb.org/~esr/jargon/html/H/hacker.html) for the word "hacker" alone:
@@ -26,6 +27,7 @@ Despite the insistence of the Jargon Files and many others in hacking communitie
 ***
 
 <div id="terminology"></div>
+
 ### The Terminology of Hacking
 
 - **Hacker -** computer/programming enthusiast; [one who uses a computer to gain unauthorized access to data, or to carry out malicious attacks](https://en.wiktionary.org/wiki/hacker#English)
@@ -43,6 +45,7 @@ Despite the insistence of the Jargon Files and many others in hacking communitie
 ***
 
 <div id="ethical"></div>
+
 ### Ethical Hacking
 
 - International Council of Electronic Commerce Consultants - [Certified Ethical Hacker certification](https://www.eccouncil.org/programs/certified-ethical-hacker-ceh/)
@@ -54,6 +57,7 @@ Despite the insistence of the Jargon Files and many others in hacking communitie
 - What does it mean to hack *ethically*?
 
 <div id="process"></div>
+
 - [The penetration testing process](https://www.sans.org/reading-room/whitepapers/auditing/conducting-penetration-test-organization-67)
 
     1. [**Planning and Preparation:**](http://www.pentest-standard.org/index.php/Pre-engagement) First and foremost, make sure you have approval to pen test. You and your target should understand the *scope* of the pen test -- which systems are to be tested when and how, the risks of such testing, and how vulnerabilities are to be disclosed. Additionally, [who within the organization you're pen testing should know about the pen testing in advance?](https://en.wikipedia.org/wiki/Hawthorne_effect)
