@@ -19,3 +19,5 @@ Welcome to the Hacking Workshop wiki! This where all the notes for the April 22,
         3. [How to Prevent SQL Injection Attacks](https://github.com/OKStateACM/Hacking_Workshop/wiki/2.-Web-Exploits#sqliprevention)
 
     2. [Cross-Site Scripting](https://github.com/OKStateACM/Hacking_Workshop/wiki/2.-Web-Exploits#xss)
+
+        1. [How to Prevent XSS Attacks](https://github.com/OKStateACM/Hacking_Workshop/wiki/2.-Web-Exploits#xssprevention)
