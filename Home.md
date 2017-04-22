@@ -24,4 +24,22 @@ Welcome to the Hacking Workshop wiki! This where all the notes for the April 22,
 
 3. [Network Attacks](https://github.com/OKStateACM/Hacking_Workshop/wiki/3.-Network-Attacks)
 
-    1. [Denial-of-Service Attacks](https://github.com/OKStateACM/Hacking_Workshop/wiki/3.-Network-Attacks#denial-of-service-attacks)
+    1. [Man-in-the-Middle Attacks](https://github.com/OKStateACM/Hacking_Workshop/wiki/3.-Network-Attacks#man-in-the-middle-attacks)
+
+    2. [Denial-of-Service Attacks](https://github.com/OKStateACM/Hacking_Workshop/wiki/3.-Network-Attacks#denial-of-service-attacks)
+
+4. [Malware](https://github.com/OKStateACM/Hacking_Workshop/wiki/4.-Malware)
+
+    1. [What is Malware?](https://github.com/OKStateACM/Hacking_Workshop/wiki/4.-Malware#what-is-malware)
+
+    2. [Viruses](https://github.com/OKStateACM/Hacking_Workshop/wiki/4.-Malware#viruses)
+
+        1. [Structure of Viruses](https://github.com/OKStateACM/Hacking_Workshop/wiki/4.-Malware#structure-of-viruses)
+
+        2. [Detecting Viruses](https://github.com/OKStateACM/Hacking_Workshop/wiki/4.-Malware#detecting-viruses)
+
+    3. [Trojans](https://github.com/OKStateACM/Hacking_Workshop/wiki/4.-Malware#trojans)
+
+    4. [Worms](https://github.com/OKStateACM/Hacking_Workshop/wiki/4.-Malware#worms)
+
+    5. [Rootkits](https://github.com/OKStateACM/Hacking_Workshop/wiki/4.-Malware#rootkits)
