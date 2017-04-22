@@ -21,3 +21,7 @@ Welcome to the Hacking Workshop wiki! This where all the notes for the April 22,
     2. [Cross-Site Scripting](https://github.com/OKStateACM/Hacking_Workshop/wiki/2.-Web-Exploits#cross-site-scripting)
 
         1. [How to Prevent XSS Attacks](https://github.com/OKStateACM/Hacking_Workshop/wiki/2.-Web-Exploits#how-to-prevent-xss-attacks)
+
+3. [Network Attacks](https://github.com/OKStateACM/Hacking_Workshop/wiki/3.-Network-Attacks)
+
+    1. [Denial-of-Service Attacks](https://github.com/OKStateACM/Hacking_Workshop/wiki/3.-Network-Attacks#denial-of-service-attacks)
