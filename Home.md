@@ -43,3 +43,13 @@ Welcome to the Hacking Workshop wiki! This where all the notes for the April 22,
     4. [Worms](https://github.com/OKStateACM/Hacking_Workshop/wiki/4.-Malware#worms)
 
     5. [Rootkits](https://github.com/OKStateACM/Hacking_Workshop/wiki/4.-Malware#rootkits)
+
+5. [Social Engineering](https://github.com/OKStateACM/Hacking_Workshop/wiki/5.-Social-Engineering)
+
+    1. [What is Social Engineering?](https://github.com/OKStateACM/Hacking_Workshop/wiki/5.-Social-Engineering#what-is-social-engineering)
+
+    2. [The Key Tradeoff](https://github.com/OKStateACM/Hacking_Workshop/wiki/5.-Social-Engineering#the-key-tradeoff)
+
+    3. [Gaining Trust](https://github.com/OKStateACM/Hacking_Workshop/wiki/5.-Social-Engineering#gaining-trust)
+
+    4. [Phishing](https://github.com/OKStateACM/Hacking_Workshop/wiki/5.-Social-Engineering#phishing)
